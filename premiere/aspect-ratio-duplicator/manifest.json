@@ -1,0 +1,22 @@
+{
+  "id": "com.pensara.aspectratioduplicator",
+  "name": "Aspect Ratio Duplicator",
+  "version": "1.0.0",
+  "main": "index.html",
+  "manifestVersion": 5,
+  "host": {
+    "app": "premierepro",
+    "minVersion": "25.6.0"
+  },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "aspectRatioPanel",
+      "label": { "default": "Aspect Ratio Duplicator" },
+      "minimumSize": { "width": 260, "height": 420 },
+      "maximumSize": { "width": 1200, "height": 2000 },
+      "preferredDockedSize": { "width": 300, "height": 520 },
+      "preferredFloatingSize": { "width": 320, "height": 560 }
+    }
+  ]
+}

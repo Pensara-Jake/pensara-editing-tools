@@ -1,0 +1,36 @@
+body {
+  padding: 12px;
+  color: var(--uxp-host-text-color, #ddd);
+  font-size: var(--uxp-host-font-size, 12px);
+}
+sp-heading {
+  margin: 12px 0 4px;
+  color: var(--uxp-host-text-color-secondary, #bbb);
+}
+.group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 4px;
+}
+sp-button {
+  margin-top: 14px;
+  width: 100%;
+}
+#log {
+  margin-top: 12px;
+  padding: 8px;
+  min-height: 80px;
+  max-height: 240px;
+  overflow-y: scroll;
+  border: 1px solid #555;
+  border-radius: 4px;
+  white-space: pre-wrap;
+  font-size: 11px;
+}
+#log .err { color: #ff7b72; }
+#log .ok { color: #7ee787; }
+footer {
+  margin-top: 8px;
+  font-size: 10px;
+  opacity: 0.6;
+}

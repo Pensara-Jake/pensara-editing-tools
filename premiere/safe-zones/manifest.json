@@ -1,0 +1,27 @@
+{
+  "id": "com.pensara.safezones",
+  "name": "Safe Zones",
+  "version": "1.0.0",
+  "main": "index.html",
+  "host": [
+    {
+      "app": "premierepro",
+      "minVersion": "25.6.0"
+    }
+  ],
+  "manifestVersion": 5,
+  "requiredPermissions": {
+    "localFileSystem": "plugin"
+  },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "safezones",
+      "label": { "default": "Safe Zones" },
+      "minimumSize": { "width": 240, "height": 380 },
+      "maximumSize": { "width": 2000, "height": 2000 },
+      "preferredDockedSize": { "width": 280, "height": 460 },
+      "preferredFloatingSize": { "width": 300, "height": 480 }
+    }
+  ]
+}

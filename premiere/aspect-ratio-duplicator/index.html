@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="index.js"></script>
+</head>
+<body>
+  <sp-heading size="XS">Aspect ratios</sp-heading>
+  <div class="group">
+    <sp-checkbox id="r-16x9">16:9</sp-checkbox>
+    <sp-checkbox id="r-1x1">1:1</sp-checkbox>
+    <sp-checkbox id="r-4x5" checked>4:5</sp-checkbox>
+    <sp-checkbox id="r-9x16" checked>9:16</sp-checkbox>
+  </div>
+
+  <sp-heading size="XS">Resolution</sp-heading>
+  <div class="group">
+    <sp-radio-group column name="res">
+      <sp-radio id="res-auto" value="auto" checked>Match source (4K if source is 4K, else HD)</sp-radio>
+      <sp-radio id="res-uhd" value="uhd">4K</sp-radio>
+      <sp-radio id="res-hd" value="hd">HD</sp-radio>
+    </sp-radio-group>
+    <sp-checkbox id="opt-vertical">Footage shot vertically (4K 4:5 = 2160x2700, 9:16 = 2160x3840)</sp-checkbox>
+  </div>
+
+  <sp-heading size="XS">Options</sp-heading>
+  <div class="group">
+    <sp-checkbox id="opt-reframe" checked>Apply Auto Reframe to every clip</sp-checkbox>
+    <sp-checkbox id="opt-bin" checked>Put new timelines in an "Aspect Ratio Versions" bin</sp-checkbox>
+  </div>
+
+  <sp-button id="go" variant="cta">Duplicate active timeline</sp-button>
+
+  <div id="log"></div>
+  <footer id="version"></footer>
+</body>
+</html>

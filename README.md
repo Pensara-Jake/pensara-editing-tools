@@ -14,13 +14,16 @@ To install, get a copy of this repository: in GitHub Desktop choose **File > Clo
 | [Cut In/Out](premiere/cut-in-out) | Premiere Pro (Mac) | 1.0.0 | Cuts the timeline at the In and Out points in one key press. |
 | [Logo Layout Panel](after-effects/logo-layout) | After Effects | 4.0.0 | Sizes and spaces a set of logos evenly inside the safe zone. |
 | [Trim Logos](after-effects/logo-layout) | Photoshop | 1.0.0 | Crops white or transparent borders off a folder of logos, ready for the Logo Layout Panel. |
+| [Safe Zones](premiere/safe-zones) | Premiere Pro 25.6+ | 1.0.0 | Adds a safe-zone overlay for 9:16, 4:5 or 1:1 delivery to the active sequence. |
+| [Ungraded Copy](premiere/ungraded-copy) | Premiere Pro 25.6+ | 1.0.0 | Duplicates the active sequence as <name>_UNGRADED with every Lumetri Color removed, for colourist handover. |
+| [Aspect Ratio Duplicator](premiere/aspect-ratio-duplicator) | Premiere Pro 25.6+ | 1.0.0 | Duplicates the active timeline into the aspect ratios you tick, at the right frame size, with optional Auto Reframe. |
 
 ## Installing
 
-### Premiere panels (Effect Keys, Split Stacker)
+### Premiere panels (Effect Keys, Split Stacker, Safe Zones, Ungraded Copy, Aspect Ratio Duplicator)
 1. In Premiere: **Settings > Plugins**, tick **Enable developer mode**, restart Premiere.
 2. Install **UXP Developer Tools** from the Creative Cloud app and open it.
-3. Click **Add Plugin**, choose the panel's `manifest.json` (`premiere/effect-keys/panel` or `premiere/split-stacker`), then click **Load**.
+3. Click **Add Plugin**, choose the panel's `manifest.json` (`premiere/effect-keys/panel`, or the tool's own folder under `premiere/` for the others), then click **Load**.
 4. In Premiere: **Window > UXP Plugins**, then choose the panel and dock it.
 
 If a panel is missing after Premiere restarts, click **Load** on it again in UXP Developer Tools.

@@ -1,0 +1,25 @@
+{
+  "id": "com.jakebench.ungradedcopy",
+  "name": "Ungraded Copy",
+  "version": "1.0.0",
+  "main": "index.html",
+  "host": [
+    {
+      "app": "premierepro",
+      "minVersion": "25.6.0"
+    }
+  ],
+  "manifestVersion": 5,
+  "requiredPermissions": {},
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "ungradedcopy",
+      "label": { "default": "Ungraded Copy" },
+      "minimumSize": { "width": 240, "height": 220 },
+      "maximumSize": { "width": 2000, "height": 2000 },
+      "preferredDockedSize": { "width": 280, "height": 340 },
+      "preferredFloatingSize": { "width": 320, "height": 380 }
+    }
+  ]
+}

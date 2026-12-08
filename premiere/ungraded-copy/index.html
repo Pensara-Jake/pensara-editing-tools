@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width" />
+    <style>
+      body { padding: 12px; color: var(--uxp-host-text-color, #ddd); font-size: 12px; }
+      .hint { opacity: 0.75; margin-bottom: 8px; line-height: 1.4; }
+      .row { display: flex; align-items: center; margin: 8px 0; }
+      #run { width: 100%; margin: 10px 0; }
+      #log { white-space: pre-wrap; font-family: monospace; font-size: 11px; opacity: 0.9; }
+      #ver { opacity: 0.45; font-size: 10px; margin-top: 12px; }
+    </style>
+    <script src="index.js"></script>
+  </head>
+  <body>
+    <div class="hint">Open the graded timeline, then click the button. A copy named <b>&lt;name&gt;_UNGRADED</b> is made with every Lumetri Color effect removed. The original is not touched.</div>
+
+    <div class="row">
+      <sp-checkbox id="openCopy" checked>Open the copy when done</sp-checkbox>
+    </div>
+
+    <sp-button id="run" variant="cta">Make ungraded copy</sp-button>
+
+    <div id="log"></div>
+    <div id="ver"></div>
+  </body>
+</html>

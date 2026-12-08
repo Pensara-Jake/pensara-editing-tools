@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-08: three Premiere panels added
+
+Added unchanged from the Tools folder on the studio Mac.
+
+- **Safe Zones 1.0.0**: safe-zone overlays for 9:16, 4:5 and 1:1. Placing overlays not yet confirmed in Premiere. A later text-colour fix (recorded as 1.0.1) was not in the Mac copy and is not included.
+- **Ungraded Copy 1.0.0**: ungraded duplicate of the active sequence for colourist handover. Not yet tested in Premiere.
+- **Aspect Ratio Duplicator 1.0.0**: duplicates the active timeline into chosen aspect ratios with optional Auto Reframe.
+
 ## 2026-11-05: first release in this repository
 
 All tools gathered into one repository and given version numbers.
